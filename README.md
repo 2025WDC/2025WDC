@@ -1,4 +1,4 @@
-<img width="1200" height="900" alt="lando norris edit" src="https://github.com/user-attachments/assets/93af2ee0-72d0-4673-927c-a5af58602ed2" />
+<img width="1200" height="900" alt="download - 2026-11-29T133032 428" src="https://github.com/user-attachments/assets/1b1f2a54-b71f-49ef-a3a5-a2bfec457574" />
 
 
 
